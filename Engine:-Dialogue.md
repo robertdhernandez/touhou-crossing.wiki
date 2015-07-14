@@ -28,4 +28,31 @@ The dialogue runner controls execution of a dialogue.
 
 ## Text Markup
 
-The displayed text can be customized to display 
+Command | Tag | Description
+--------|-----|-------------
+**bold** | `[b]{text}[/b]` | Makes {text} bold.
+**center** | `[center]{text}[/center]` | Makes {text} centered.
+**color** | `[color=<code/name>]{text}[/color]` | Change {text} color, use # format such as #ff00ff or name.
+**italics** | `[i]{text}[/i]` | Makes {text} italics.
+**left** | `[left]{text}[/left]` | Makes {text} left-aligned.
+**right** | `[right]{text}[/right]` | Makes {text} right-aligned.
+
+### Built-In Color Names
+
+List of valid color names for the [color=<name>] tag:
+
+* aqua
+* black
+* blue
+* fuchsia
+* gray
+* green
+* lime
+* maroon
+* navy
+* purple
+* red
+* silver
+* teal
+* white
+* yellow
