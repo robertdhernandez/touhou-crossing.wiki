@@ -2,6 +2,8 @@
 
 Dialogue is a critical portion of the game, therefore it is important to get accustomed to how it works. 
 
+**IMPORTANT NOTE:** This is all conceptual at the moment. The improved dialogue system will follow how it is defined here, but the current system is very different. 
+
 #### dialogue_create()
 
 Creates a new dialogue node. Dialogue nodes have one or more pages of text. Once every page has been shown, responses are shown, which are child dialogue nodes. If a node contains no responses, it is considered a **leaf** and exits.
